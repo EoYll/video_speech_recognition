@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# 构建产物
+build/
+dist/
+
+# 构建产物（由 generate_icon.py 生成）
+icon.ico
+icon.png
+
+# 输出文件（字幕、音频等）
+output/
+
+# 本地快捷方式 / 启动脚本
+视频语音识别.lnk
+运行.bat
+
+# 配置文件（含 API Key，不要提交！）
+config/settings.json
+
+# 虚拟环境
+.venv/
+.venv_cpu/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
